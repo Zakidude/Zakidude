@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hello.gif" width="100%" alt="Zaki — Thoughtful code. Playful curiosity. Grey flowing fabric, a ceramic cat, and gentle looping motion." />
+  <img src="assets/ascii-tide.gif" width="100%" alt="Zaki. Building. Learning. Leaving traces. Flowing blue-silver ASCII waves with a blinking cat riding the tide." />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="#selected-work">Selected work</a> &nbsp; · &nbsp;
-  <a href="#the-journey">The journey</a> &nbsp; · &nbsp;
+  <a href="#the-trace-so-far">The trace so far</a> &nbsp; · &nbsp;
   <a href="https://github.com/Zakidude?tab=repositories">All repositories</a>
 </p>
 
@@ -21,12 +21,12 @@ From simulated ecosystems to tools for everyday rituals.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Zakidude/EcoSphere"><img src="assets/EcoSphere.svg" width="100%" alt="EcoSphere — A living ecosystem in Java. Java and libGDX. Explore repository." /></a></td>
-    <td width="50%"><a href="https://github.com/Zakidude/DhikrFlow"><img src="assets/DhikrFlow.svg" width="100%" alt="DhikrFlow — A modern Tasbeeh platform. JavaScript. Explore repository." /></a></td>
+    <td width="50%"><a href="https://github.com/Zakidude/EcoSphere"><img src="assets/EcoSphere-tide.svg" width="100%" alt="EcoSphere — Java ecosystem simulator. Java and libGDX. Explore repository." /></a></td>
+    <td width="50%"><a href="https://github.com/Zakidude/DhikrFlow"><img src="assets/DhikrFlow-tide.svg" width="100%" alt="DhikrFlow — A modern Tasbeeh platform. JavaScript. Explore repository." /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/Zakidude/prayer-tracker-app"><img src="assets/prayer-tracker-app.svg" width="100%" alt="Prayer Tracker — An experiment in daily practice. TypeScript. Explore repository." /></a></td>
-    <td width="50%"><a href="https://github.com/Zakidude/chatbot"><img src="assets/chatbot.svg" width="100%" alt="Chatbot — Exploring conversation through code. Python. Explore repository." /></a></td>
+    <td width="50%"><a href="https://github.com/Zakidude/prayer-tracker-app"><img src="assets/prayer-tracker-app-tide.svg" width="100%" alt="Prayer Tracker — An experiment in daily practice. TypeScript. Explore repository." /></a></td>
+    <td width="50%"><a href="https://github.com/Zakidude/chatbot"><img src="assets/chatbot-tide.svg" width="100%" alt="Chatbot — Exploring conversation through code. Python. Explore repository." /></a></td>
   </tr>
 </table>
 
@@ -34,9 +34,9 @@ From simulated ecosystems to tools for everyday rituals.
 
 <br>
 
-### The journey
+### The trace so far
 
-<a href="https://github.com/Zakidude?tab=overview"><img src="assets/progress.svg" width="100%" alt="Current-year contribution graph, public repository count, language count, and GitHub joining year. Refreshed daily from public GitHub data." /></a>
+<a href="https://github.com/Zakidude?tab=overview"><img src="assets/progress-tide.svg" width="100%" alt="The trace so far: a ribbon of real daily contributions, arranged in calendar weeks. Public repository count, language count, and joining year. Refreshed daily." /></a>
 
 | First steps | Making useful things | Building living systems |
 | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ From simulated ecosystems to tools for everyday rituals.
 
 <br>
 
-<img src="assets/toolkit.svg" width="100%" alt="Tools in practice: HTML, Java, JavaScript, Python, and TypeScript — languages present in my public repositories." />
+<img src="assets/toolkit-tide.svg" width="100%" alt="Tools in practice: HTML, Java, JavaScript, Python, and TypeScript — languages present in my public repositories." />
 
 <br><br>
 

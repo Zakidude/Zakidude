@@ -56,6 +56,8 @@ for x,value,label in [(28,len(repos),'public repositories'),(330,len(languages),
 save('progress.svg',1000,310,graph)
 (OUT/'data.json').write_text(json.dumps(dict(updated=today,public_repos=len(repos),languages=languages,contributions=dict(year=year,total=total,days=days)),indent=2),encoding='utf-8')
 print(f'Updated 4 project cards, {len(languages)} languages, {total} contributions.')
+from render_tide import build
+build(json.loads((OUT/'data.json').read_text()))
 if '--banner' in sys.argv:
     from PIL import Image,ImageDraw,ImageFont
     source=Image.open(OUT/'hero-source.webp').convert('RGB')
