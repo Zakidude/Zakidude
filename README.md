@@ -1,53 +1,32 @@
-<p align="center">
-  <img src="assets/ascii-tide.gif" width="100%" alt="Zaki. Building. Learning. Leaving traces. Flowing blue-silver ASCII waves with a blinking cat riding the tide." />
-</p>
+<img src="assets/header.svg" width="100%" alt="Syed Nemathulla Zaki — Student. Building useful tools for everyday life" />
 
-<p align="center">
-  <b>Syed Nemathulla Zaki</b><br>
-  Turning small ideas into working projects. Learning through the things I build.
-</p>
+<br/>
 
-<p align="center">
-  <a href="#selected-work">Selected work</a> &nbsp; · &nbsp;
-  <a href="#the-trace-so-far">The trace so far</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Zakidude?tab=repositories">All repositories</a>
-</p>
+**Working with**
 
-<br>
+Java · Python · HTML · CSS · React · SQL · Git · Docker · ML · Prompt engineering · UI/UX fundamentals
 
-### Selected work
+[Repositories ↗](https://github.com/Zakidude?tab=repositories)
 
-From simulated ecosystems to tools for everyday rituals.
+<details>
+<summary>Skills in motion</summary>
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/Zakidude/EcoSphere"><img src="assets/EcoSphere-tide.svg" width="100%" alt="EcoSphere — Java ecosystem simulator. Java and libGDX. Explore repository." /></a></td>
-    <td width="50%"><a href="https://github.com/Zakidude/DhikrFlow"><img src="assets/DhikrFlow-tide.svg" width="100%" alt="DhikrFlow — A modern Tasbeeh platform. JavaScript. Explore repository." /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Zakidude/prayer-tracker-app"><img src="assets/prayer-tracker-app-tide.svg" width="100%" alt="Prayer Tracker — An experiment in daily practice. TypeScript. Explore repository." /></a></td>
-    <td width="50%"><a href="https://github.com/Zakidude/chatbot"><img src="assets/chatbot-tide.svg" width="100%" alt="Chatbot — Exploring conversation through code. Python. Explore repository." /></a></td>
-  </tr>
-</table>
+<br/>
+<img src="assets/orbit.svg" width="100%" alt="Skills in orbit" />
 
-<p align="center"><a href="https://dhikr-flow.vercel.app">Try DhikrFlow</a> &nbsp; · &nbsp; <a href="https://github.com/Zakidude/EcoSphere#readme">Explore the EcoSphere simulator</a></p>
+</details>
 
-<br>
+<details>
+<summary>Activity</summary>
 
-### The trace so far
+<br/>
 
-<a href="https://github.com/Zakidude?tab=overview"><img src="assets/progress-tide.svg" width="100%" alt="The trace so far: a ribbon of real daily contributions, arranged in calendar weeks. Public repository count, language count, and joining year. Refreshed daily." /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zakidude/Zakidude/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zakidude/Zakidude/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Zakidude/Zakidude/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
-| First steps | Making useful things | Building living systems |
-| :--- | :--- | :--- |
-| **March 2022** · Joined GitHub | **July 2026** · Created [DhikrFlow](https://github.com/Zakidude/DhikrFlow) | **December 2026** · Created [EcoSphere](https://github.com/Zakidude/EcoSphere) |
+<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Zakidude&amp;hide_border=true&amp;hide_title=true&amp;hide_rank=true&amp;show_icons=false&amp;bg_color=000000&amp;text_color=aaaaaa&amp;title_color=dddddd" />
 
-<sub>Milestones reflect account and repository creation dates. Contribution totals follow GitHub's visibility rules; the graphic shows its latest refresh date.</sub>
-
-<br>
-
-<img src="assets/toolkit-tide.svg" width="100%" alt="Tools in practice: HTML, Java, JavaScript, Python, and TypeScript — languages present in my public repositories." />
-
-<br><br>
-
-<p align="center"><sub>A work in progress. Just like me.<br>Made with care. Supervised by a cat.</sub></p>
+</details>
